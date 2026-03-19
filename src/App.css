@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🔥 NAVBAR */
+.navbar {
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* 🔥 BUTTON */
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: white;
+  color: #007bff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e6f0ff;
+}
+
+/* 🔥 LAYOUT */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 20px;
+  width: 100%;
+}
+
+/* 🔥 CARD */
+.card {
+  padding: 20px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+/* 🔥 SEARCH */
+input {
+  padding: 10px;
+  margin: 20px;
+  width: 90%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* 🔥 SIDEBAR */
+.sidebar {
+  min-width: 200px;
+  padding: 20px;
+}
+
+/* 🔥 CART */
+.cart {
+  padding: 20px;
+}
